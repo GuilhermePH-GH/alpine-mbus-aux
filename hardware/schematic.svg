@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1080" width="1560" height="1080" font-family="Arial, Helvetica, sans-serif"><rect width="1560" height="1080" fill="#fff"/><g stroke="#111" stroke-width="2" fill="none" stroke-linejoin="round"><text x="50" y="50" font-size="20" text-anchor="start" font-weight="bold" fill="#1d4f91" stroke="none">1. M-Bus interface</text>
+<rect x="50" y="100" width="180" height="350" fill="#fbfbfb"/>
+<text x="140" y="92" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">Radio, 8-pin DIN</text>
+<text x="62" y="136" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">BUS</text>
+<text x="222" y="136" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">1</text>
+<polyline points="230,130 250,130"/>
+<text x="62" y="178" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Audio GND</text>
+<text x="222" y="178" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">2</text>
+<polyline points="230,172 250,172"/>
+<text x="256" y="178" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">see 4</text>
+<text x="62" y="220" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">BUS GND</text>
+<text x="222" y="220" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">3</text>
+<polyline points="230,214 250,214"/>
+<text x="256" y="220" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">GND</text>
+<text x="62" y="262" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Right</text>
+<text x="222" y="262" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">4</text>
+<polyline points="230,256 250,256"/>
+<text x="256" y="262" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">see 4</text>
+<text x="62" y="304" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Left</text>
+<text x="222" y="304" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">5</text>
+<polyline points="230,298 250,298"/>
+<text x="256" y="304" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">see 4</text>
+<text x="62" y="346" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">+12 V BATT</text>
+<text x="222" y="346" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">6</text>
+<polyline points="230,340 250,340"/>
+<text x="256" y="346" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">not used</text>
+<text x="62" y="388" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">ACC</text>
+<text x="222" y="388" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">7</text>
+<polyline points="230,382 250,382"/>
+<text x="256" y="388" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">see 3</text>
+<text x="62" y="430" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">GND</text>
+<text x="222" y="430" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">8</text>
+<polyline points="230,424 250,424"/>
+<text x="256" y="430" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">GND</text>
+<polyline points="250,130 740,130 740,310"/>
+<text x="430" y="121" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">BUS (about 12 V idle)</text>
+<polygon points="425,310 415,297 385,297 385,323 415,323" fill="#eef3fb"/>
+<text x="401.0" y="316" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">TX</text>
+<polyline points="425,310 435,310"/>
+<rect x="435" y="301" width="60" height="18" fill="#fff"/>
+<polyline points="495,310 505,310"/>
+<text x="465" y="294" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">4k7</text>
+<polyline points="505,310 560,310"/>
+<circle cx="530" cy="310" r="4.5" fill="#111"/>
+<polyline points="530,310 530,320"/>
+<rect x="521" y="320" width="18" height="50" fill="#fff"/>
+<polyline points="530,370 530,380"/>
+<text x="514" y="351" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">10k</text>
+<polyline points="530,380 530,390"/>
+<polyline points="516,390 544,390"/>
+<polyline points="521,395 539,395"/>
+<polyline points="526,400 534,400"/>
+<circle cx="606" cy="310" r="31" fill="none"/>
+<polyline points="560,310 592,310"/>
+<line x1="592" y1="292" x2="592" y2="328" stroke-width="4"/>
+<polyline points="592,302 620,285 620,265"/>
+<polyline points="592,318 620,335 620,355"/>
+<polygon points="619.0,334.5 612.2,324.5 607.0,333.1" fill="#111" stroke="none"/>
+<text x="645" y="308" font-size="17" text-anchor="start" font-weight="bold" fill="#111" stroke="none">Q1</text>
+<text x="645" y="328" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">BC337</text>
+<polyline points="620,265 620,130"/>
+<circle cx="620" cy="130" r="4.5" fill="#111"/>
+<polyline points="620,355 620,380"/>
+<polyline points="620,380 620,390"/>
+<polyline points="606,390 634,390"/>
+<polyline points="611,395 629,395"/>
+<polyline points="616,400 624,400"/>
+<polyline points="740,310 750,310"/>
+<rect x="750" y="301" width="60" height="18" fill="#fff"/>
+<polyline points="810,310 820,310"/>
+<text x="780" y="294" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">150k</text>
+<polyline points="820,310 840,310"/>
+<circle cx="886" cy="310" r="31" fill="none"/>
+<polyline points="840,310 872,310"/>
+<line x1="872" y1="292" x2="872" y2="328" stroke-width="4"/>
+<polyline points="872,302 900,285 900,265"/>
+<polyline points="872,318 900,335 900,355"/>
+<polygon points="899.0,334.5 892.2,324.5 887.0,333.1" fill="#111" stroke="none"/>
+<text x="925" y="308" font-size="17" text-anchor="start" font-weight="bold" fill="#111" stroke="none">Q2</text>
+<text x="925" y="328" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">BC337</text>
+<polyline points="900,265 900,210"/>
+<circle cx="900" cy="210" r="4.5" fill="#111"/>
+<polyline points="900,140 900,150"/>
+<rect x="891" y="150" width="18" height="50" fill="#fff"/>
+<polyline points="900,200 900,210"/>
+<text x="916" y="181" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">10k</text>
+<polyline points="900,140 900,128"/>
+<polyline points="889,128 911,128"/>
+<text x="900" y="121" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">+5 V</text>
+<polyline points="900,210 950,210"/>
+<polygon points="950,210 960,197 990,197 990,223 960,223" fill="#eef3fb"/>
+<text x="974.0" y="216" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">RX</text>
+<polyline points="900,355 900,380"/>
+<polyline points="900,380 900,390"/>
+<polyline points="886,390 914,390"/>
+<polyline points="891,395 909,395"/>
+<polyline points="896,400 904,400"/>
+<text x="1060" y="50" font-size="20" text-anchor="start" font-weight="bold" fill="#1d4f91" stroke="none">2. Microcontroller</text>
+<rect x="1210" y="100" width="170" height="330" fill="#fbfbfb"/>
+<text x="1295" y="92" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">ATtiny85</text>
+<text x="1220" y="146" font-size="16" text-anchor="start" font-weight="bold" fill="#111" stroke="none">1</text>
+<text x="1238" y="146" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">RESET</text>
+<polyline points="1210,140 1190,140"/>
+<text x="1220" y="266" font-size="16" text-anchor="start" font-weight="bold" fill="#111" stroke="none">8</text>
+<text x="1238" y="266" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">VCC</text>
+<polyline points="1210,260 1190,260"/>
+<text x="1220" y="406" font-size="16" text-anchor="start" font-weight="bold" fill="#111" stroke="none">4</text>
+<text x="1238" y="406" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">GND</text>
+<polyline points="1210,400 1190,400"/>
+<polyline points="1110,140 1120,140"/>
+<rect x="1120" y="131" width="60" height="18" fill="#fff"/>
+<polyline points="1180,140 1190,140"/>
+<text x="1150" y="124" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">10k</text>
+<polyline points="1110,140 1090,140"/>
+<polyline points="1090,140 1090,128"/>
+<polyline points="1079,128 1101,128"/>
+<text x="1090" y="121" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">+5 V</text>
+<polyline points="1190,260 1090,260"/>
+<polyline points="1090,260 1090,248"/>
+<polyline points="1079,248 1101,248"/>
+<text x="1090" y="241" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">+5 V</text>
+<circle cx="1150" cy="260" r="4.5" fill="#111"/>
+<polyline points="1150,260 1150,290"/>
+<polyline points="1136,290 1164,290"/>
+<polyline points="1136,299 1164,299"/>
+<polyline points="1150,299 1150,330"/>
+<text x="1170" y="301" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">100n</text>
+<polyline points="1150,330 1150,340"/>
+<polyline points="1136,340 1164,340"/>
+<polyline points="1141,345 1159,345"/>
+<polyline points="1146,350 1154,350"/>
+<polyline points="1190,400 1180,400 1180,410"/>
+<polyline points="1180,410 1180,420"/>
+<polyline points="1166,420 1194,420"/>
+<polyline points="1171,425 1189,425"/>
+<polyline points="1176,430 1184,430"/>
+<text x="1370" y="146" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">6</text>
+<text x="1352" y="146" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">PB1</text>
+<polyline points="1380,140 1400,140"/>
+<polygon points="1400,140 1410,127 1440,127 1440,153 1410,153" fill="#eef3fb"/>
+<text x="1424.0" y="146" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">TX</text>
+<text x="1370" y="206" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">7</text>
+<text x="1352" y="206" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">PB2</text>
+<polyline points="1380,200 1400,200"/>
+<polygon points="1400,200 1410,187 1440,187 1440,213 1410,213" fill="#eef3fb"/>
+<text x="1424.0" y="206" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">RX</text>
+<text x="1370" y="266" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">5</text>
+<text x="1352" y="266" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">PB0</text>
+<polyline points="1380,260 1400,260"/>
+<polygon points="1400,260 1410,247 1458,247 1458,273 1410,273" fill="#eef3fb"/>
+<text x="1433.0" y="266" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">NEXT</text>
+<text x="1370" y="326" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">2</text>
+<text x="1352" y="326" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">PB3</text>
+<polyline points="1380,320 1400,320"/>
+<polygon points="1400,320 1410,307 1458,307 1458,333 1410,333" fill="#eef3fb"/>
+<text x="1433.0" y="326" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">PREV</text>
+<text x="1370" y="386" font-size="16" text-anchor="end" font-weight="bold" fill="#111" stroke="none">3</text>
+<text x="1352" y="386" font-size="16" text-anchor="end" font-weight="normal" fill="#111" stroke="none">PB4</text>
+<polyline points="1380,380 1400,380"/>
+<polygon points="1400,380 1410,367 1458,367 1458,393 1410,393" fill="#eef3fb"/>
+<text x="1433.0" y="386" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">PLAY</text>
+<text x="50" y="530" font-size="20" text-anchor="start" font-weight="bold" fill="#1d4f91" stroke="none">3. Power supply (car)</text>
+<text x="50" y="640" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">ACC (DIN 7)</text>
+<polyline points="145,635 175,635"/>
+<polygon points="175,623 175,647 197,635" fill="#111"/>
+<polyline points="197,622 197,648"/>
+<text x="186" y="612" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">1N4007</text>
+<polyline points="197,635 220,635"/>
+<polyline points="220,635 230,635"/>
+<rect x="230" y="626" width="60" height="18" fill="#fff"/>
+<polyline points="290,635 300,635"/>
+<text x="260" y="619" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">47R 1W</text>
+<polyline points="300,635 470,635"/>
+<circle cx="325" cy="635" r="4.5" fill="#111"/>
+<polyline points="325,635 325,672"/>
+<polygon points="312,694 338,694 325,672" fill="#111"/>
+<polyline points="308,678 312,672 338,672 342,666"/>
+<polyline points="325,694 325,705"/>
+<text x="300" y="690" font-size="15" text-anchor="end" font-weight="normal" fill="#111" stroke="none">24 V 1 W</text>
+<polyline points="325,705 325,715"/>
+<polyline points="311,715 339,715"/>
+<polyline points="316,720 334,720"/>
+<polyline points="321,725 329,725"/>
+<circle cx="385" cy="635" r="4.5" fill="#111"/>
+<polyline points="385,635 385,665"/>
+<polyline points="371,665 399,665"/>
+<polyline points="371,674 399,674"/>
+<polyline points="385,674 385,705"/>
+<text x="405" y="676" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">100u</text>
+<text x="363" y="662" font-size="17" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">+</text>
+<text x="405" y="696" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">35 V</text>
+<polyline points="385,705 385,715"/>
+<polyline points="371,715 399,715"/>
+<polyline points="376,720 394,720"/>
+<polyline points="381,725 389,725"/>
+<rect x="470" y="605" width="110" height="60" fill="#fbfbfb"/>
+<text x="525" y="641" font-size="17" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">78L05</text>
+<polyline points="525,665 525,705"/>
+<polyline points="525,705 525,715"/>
+<polyline points="511,715 539,715"/>
+<polyline points="516,720 534,720"/>
+<polyline points="521,725 529,725"/>
+<polyline points="580,635 660,635"/>
+<circle cx="625" cy="635" r="4.5" fill="#111"/>
+<polyline points="625,635 625,665"/>
+<polyline points="611,665 639,665"/>
+<polyline points="611,674 639,674"/>
+<polyline points="625,674 625,705"/>
+<text x="645" y="676" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">100n</text>
+<polyline points="625,705 625,715"/>
+<polyline points="611,715 639,715"/>
+<polyline points="616,720 634,720"/>
+<polyline points="621,725 629,725"/>
+<polyline points="660,635 660,623"/>
+<polyline points="649,623 671,623"/>
+<text x="660" y="616" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">+5 V</text>
+<text x="50" y="800" font-size="20" text-anchor="start" font-weight="bold" fill="#1d4f91" stroke="none">4. Audio input</text>
+<text x="50" y="856" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Left</text>
+<polyline points="140,850 430,850"/>
+<text x="440" y="856" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">DIN 5 (Left)</text>
+<text x="50" y="996" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Right</text>
+<polyline points="140,990 430,990"/>
+<text x="440" y="996" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">DIN 4 (Right)</text>
+<text x="50" y="926" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">Audio GND</text>
+<polyline points="140,920 430,920"/>
+<text x="440" y="926" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">DIN 2 (Audio GND)</text>
+<polyline points="330,850 330,860"/>
+<rect x="321" y="860" width="18" height="50" fill="#fff"/>
+<polyline points="330,910 330,920"/>
+<text x="346" y="891" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">10k</text>
+<circle cx="330" cy="850" r="4.5" fill="#111"/>
+<circle cx="330" cy="920" r="4.5" fill="#111"/>
+<polyline points="330,920 330,930"/>
+<rect x="321" y="930" width="18" height="50" fill="#fff"/>
+<polyline points="330,980 330,990"/>
+<text x="346" y="961" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">10k</text>
+<circle cx="330" cy="990" r="4.5" fill="#111"/>
+<text x="50" y="1040" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">Keep Audio GND apart from GND on this board: the radio input is differential.</text>
+<text x="760" y="530" font-size="20" text-anchor="start" font-weight="bold" fill="#1d4f91" stroke="none">5. Bluetooth outputs (Bluetooth firmware only)</text>
+<polygon points="850,620 840,607 792,607 792,633 840,633" fill="#eef3fb"/>
+<text x="817.0" y="626" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">NEXT</text>
+<polyline points="850,620 860,620"/>
+<rect x="860" y="611" width="60" height="18" fill="#fff"/>
+<polyline points="920,620 930,620"/>
+<text x="890" y="604" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">1k</text>
+<polyline points="930,620 1010,620 1010,638"/>
+<rect x="970" y="595" width="150" height="110" fill="#fbfbfb"/>
+<text x="1045" y="588" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">OK1  PC817</text>
+<polyline points="970,620 1010,620 1010,638"/>
+<polygon points="998,638 1022,638 1010,660" fill="#111"/>
+<polyline points="998,660 1022,660"/>
+<polyline points="1010,660 1010,680 950,680"/>
+<polyline points="950,680 950,690"/>
+<polyline points="936,690 964,690"/>
+<polyline points="941,695 959,695"/>
+<polyline points="946,700 954,700"/>
+<line x1="1070" y1="630" x2="1070" y2="670" stroke-width="4"/>
+<polyline points="1070,642 1095,620 1150,620"/>
+<polyline points="1070,658 1095,680 1150,680"/>
+<polygon points="1093.0,678.0 1088.0,667.0 1081.4,674.5" fill="#111" stroke="none"/>
+<polyline points="1030,644 1056,644"/>
+<polygon points="1058.0,644.0 1047.0,639.0 1047.0,649.0" fill="#111" stroke="none"/>
+<polyline points="1030,656 1056,656"/>
+<polygon points="1058.0,656.0 1047.0,651.0 1047.0,661.0" fill="#111" stroke="none"/>
+<text x="958" y="614" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">1</text>
+<text x="958" y="674" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">2</text>
+<text x="1128" y="614" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">4</text>
+<text x="1128" y="674" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">3</text>
+<text x="1160" y="626" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">NEXT button, positive side</text>
+<text x="1160" y="686" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">NEXT button, other side</text>
+<polygon points="850,760 840,747 792,747 792,773 840,773" fill="#eef3fb"/>
+<text x="817.0" y="766" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">PREV</text>
+<polyline points="850,760 860,760"/>
+<rect x="860" y="751" width="60" height="18" fill="#fff"/>
+<polyline points="920,760 930,760"/>
+<text x="890" y="744" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">1k</text>
+<polyline points="930,760 1010,760 1010,778"/>
+<rect x="970" y="735" width="150" height="110" fill="#fbfbfb"/>
+<text x="1045" y="728" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">OK2  PC817</text>
+<polyline points="970,760 1010,760 1010,778"/>
+<polygon points="998,778 1022,778 1010,800" fill="#111"/>
+<polyline points="998,800 1022,800"/>
+<polyline points="1010,800 1010,820 950,820"/>
+<polyline points="950,820 950,830"/>
+<polyline points="936,830 964,830"/>
+<polyline points="941,835 959,835"/>
+<polyline points="946,840 954,840"/>
+<line x1="1070" y1="770" x2="1070" y2="810" stroke-width="4"/>
+<polyline points="1070,782 1095,760 1150,760"/>
+<polyline points="1070,798 1095,820 1150,820"/>
+<polygon points="1093.0,818.0 1088.0,807.0 1081.4,814.5" fill="#111" stroke="none"/>
+<polyline points="1030,784 1056,784"/>
+<polygon points="1058.0,784.0 1047.0,779.0 1047.0,789.0" fill="#111" stroke="none"/>
+<polyline points="1030,796 1056,796"/>
+<polygon points="1058.0,796.0 1047.0,791.0 1047.0,801.0" fill="#111" stroke="none"/>
+<text x="958" y="754" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">1</text>
+<text x="958" y="814" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">2</text>
+<text x="1128" y="754" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">4</text>
+<text x="1128" y="814" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">3</text>
+<text x="1160" y="766" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">PREV button, positive side</text>
+<text x="1160" y="826" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">PREV button, other side</text>
+<polygon points="850,900 840,887 792,887 792,913 840,913" fill="#eef3fb"/>
+<text x="817.0" y="906" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">PLAY</text>
+<polyline points="850,900 860,900"/>
+<rect x="860" y="891" width="60" height="18" fill="#fff"/>
+<polyline points="920,900 930,900"/>
+<text x="890" y="884" font-size="16" text-anchor="middle" font-weight="normal" fill="#111" stroke="none">1k</text>
+<polyline points="930,900 1010,900 1010,918"/>
+<rect x="970" y="875" width="150" height="110" fill="#fbfbfb"/>
+<text x="1045" y="868" font-size="16" text-anchor="middle" font-weight="bold" fill="#111" stroke="none">OK3  PC817</text>
+<polyline points="970,900 1010,900 1010,918"/>
+<polygon points="998,918 1022,918 1010,940" fill="#111"/>
+<polyline points="998,940 1022,940"/>
+<polyline points="1010,940 1010,960 950,960"/>
+<polyline points="950,960 950,970"/>
+<polyline points="936,970 964,970"/>
+<polyline points="941,975 959,975"/>
+<polyline points="946,980 954,980"/>
+<line x1="1070" y1="910" x2="1070" y2="950" stroke-width="4"/>
+<polyline points="1070,922 1095,900 1150,900"/>
+<polyline points="1070,938 1095,960 1150,960"/>
+<polygon points="1093.0,958.0 1088.0,947.0 1081.4,954.5" fill="#111" stroke="none"/>
+<polyline points="1030,924 1056,924"/>
+<polygon points="1058.0,924.0 1047.0,919.0 1047.0,929.0" fill="#111" stroke="none"/>
+<polyline points="1030,936 1056,936"/>
+<polygon points="1058.0,936.0 1047.0,931.0 1047.0,941.0" fill="#111" stroke="none"/>
+<text x="958" y="894" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">1</text>
+<text x="958" y="954" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">2</text>
+<text x="1128" y="894" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">4</text>
+<text x="1128" y="954" font-size="14" text-anchor="middle" font-weight="normal" fill="#555" stroke="none">3</text>
+<text x="1160" y="906" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">PLAY/PAUSE button, positive side</text>
+<text x="1160" y="966" font-size="16" text-anchor="start" font-weight="normal" fill="#111" stroke="none">PLAY/PAUSE button, other side</text>
+<text x="760" y="1040" font-size="15" text-anchor="start" font-weight="normal" fill="#555" stroke="none">Check button polarity on the Bluetooth board. To test without it: 1k + LED to GND on each output.</text></g></svg>
