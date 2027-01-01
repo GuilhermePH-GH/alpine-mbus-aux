@@ -2,7 +2,9 @@
 
 *[English version](README.md)*
 
-![Alpine TDM-7531 em modo CD, mostrando disco 1, faixa 01, com o ATtiny85 no papel do changer](docs/images/display.jpg)
+[![Alpine TDM-7531 em modo CD, mostrando disco 1, faixa 01, com o ATtiny85 no papel do changer](docs/images/display.jpg)](https://youtu.be/n1nK0zFKLmA)
+
+*Clique na foto para ver o vídeo de demonstração.*
 
 Acrescenta uma entrada auxiliar a toca-fitas e rádios Alpine antigos que têm conector de CD-changer M-Bus (DIN redondo de 8 pinos). Um ATtiny85 finge ser o CD-changer, e o rádio entra em CD e libera a entrada de áudio. Um firmware opcional também transforma os botões do próprio rádio em próxima, anterior e play/pause para uma placa de áudio Bluetooth.
 

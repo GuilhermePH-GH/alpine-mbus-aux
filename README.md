@@ -2,7 +2,9 @@
 
 *[Versão em português](README.pt-BR.md)*
 
-![Alpine TDM-7531 in CD mode, showing disc 1, track 01, with the ATtiny85 acting as the changer](docs/images/display.jpg)
+[![Alpine TDM-7531 in CD mode, showing disc 1, track 01, with the ATtiny85 acting as the changer](docs/images/display.jpg)](https://youtu.be/n1nK0zFKLmA)
+
+*Click the photo to watch the demo video (in Portuguese).*
 
 Adds an auxiliary input to old Alpine cassette and radio head units that have an M-Bus CD changer connector (8-pin round DIN). An ATtiny85 pretends to be the CD changer, so the radio switches to CD and opens its audio input. An optional firmware also turns the radio's own buttons into next, previous and play/pause for a Bluetooth audio board.
 
